@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+/users.sql
+/uploads/*
+!/uploads/.gitkeep
